@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASIA PRIDE ROLEPLAY</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f1f13;
+            color: white;
+            text-align: center;
+        }
+
+        .container { padding: 20px; }
+
+        /* LOGO IMG */
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin: 20px auto;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+        .title {
+            font-size: 32px;
+            font-weight: bold;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        .neon-line {
+            width: 60%;
+            height: 6px;
+            margin: 15px auto;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #ff00ff, #ff66cc);
+            box-shadow: 0 0 15px #ff00ff;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff00ff; }
+            to { box-shadow: 0 0 25px #ff66cc; }
+        }
+
+        .info-box {
+            background: rgba(255,255,255,0.07);
+            padding: 20px;
+            width: 85%;
+            margin: 20px auto;
+            border-radius: 12px;
+            line-height: 1.6;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .discord-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #5865F2;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .monitor {
+            margin: 25px auto;
+            padding: 15px;
+            background: rgba(255,255,255,0.08);
+            width: 80%;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .green { color: #00ff66; font-weight: bold; }
+
+        .section-title {
+            font-size: 28px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 8px #00ff88;
+        }
+
+        .side-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .side-box {
+            width: 200px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 10px;
+            padding: 15px;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: 0.2s;
+        }
+
+        .side-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 12px #00ff66;
+        }
+
+        .side-box img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .side-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* POPUP */
+        #welcomePopup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 99999;
+        }
+
+        #popupBox {
+            background: #1b1b1b;
+            padding: 25px;
+            width: 85%;
+            max-width: 350px;
+            border-radius: 12px;
+            border: 1px solid #444;
+        }
+
+        #popupBox button {
+            padding: 10px 15px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #yesMusic { background: #00c853; color: white; }
+        #noMusic { background: #d50000; color: white; }
+
+        /* GALERI */
+        .gallery {
+            margin-top: 60px;
+        }
+
+        .gallery img {
+            width: 85%;
+            border-radius: 12px;
+            border: 2px solid rgba(255,255,255,0.2);
+            margin-bottom: 20px;
+        }
+
+        .copyright {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<!-- POPUP -->
+<div id="welcomePopup">
+    <div id="popupBox">
+        <h2>WELCOME TO WEBSITE ASIA PRIDE ROLEPLAY</h2>
+        <p>Mau nyalain musik?</p>
+        <button id="yesMusic">IYA</button>
+        <button id="noMusic">TIDAK</button>
+    </div>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="ASIA PRIDE ONTOP.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <!-- LOGO PAKAI GAMBAR -->
+    <div class="logo">
+        <img src="file_000000002db072099b5ebc2220a8287c.png" alt="LOGO">
+    </div>
+
+    <div class="title">ASIA PRIDE ROLEPLAY GTA SAMP</div>
+    <div class="neon-line"></div>
+
+    <div class="info-box">
+        <p>
+            Halo selamat datang di website <b>ASIA PRIDE ROLEPLAY</b>.<br>
+            Jika ingin bermain bisa datang ke Discord untuk membuat akun UCP,
+            dan ambil IP server lalu silahkan bermain.<br>
+            Jangan lupa terapkan aturan dan rules GTA Samp RolePlay.
+        </p>
+        <a href="https://discord.gg/tuR2NcVc2" target="_blank" class="discord-btn">Masuk Discord</a>
+    </div>
+
+    <div class="monitor">
+        <p class="green">🟢 SERVER ON 🟢</p>
+        <p><b>Jumlah Player:</b> <span id="playerCount">35</span></p>
+        <p><b>Ping Server:</b> <span id="pingValue">40</span> ms</p>
+        <p><b>IP Server:</b> 157.245.52.148:7777</p>
+    </div>
+
+    <!-- GODSIDE -->
+    <div class="section-title">🛡️ G O D S I D E</div>
+    <div class="side-container">
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">👮‍♂️ POLICE</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">🧑‍⚕️ MEDIS</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">📻 SANA / RADIO</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">🍔 PEDAGANG</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">🔧 BENGKEL</div></div>
+    </div>
+
+    <!-- BADSIDE -->
+    <div class="section-title">🔥 B A D S I D E</div>
+    <div class="side-container">
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">☠️ GANG STREET</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">💰 MAFIA</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">🚙 JDM</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">🏍️ MC</div></div>
+        <div class="side-box"><img src="https://via.placeholder.com/200"><div class="side-name">💂 CARTEL</div></div>
+    </div>
+
+    <!-- GALERI -->
+    <div class="gallery">
+        <h2>📸 Galeri Server</h2>
+        <img src="download.jpeg" alt="Galeri">
+    </div>
+
+    <div class="copyright">
+        copyright ASIA PRIDE ROLEPLAY GTA SAMP 2026
+    </div>
+
+</div>
+
+<script>
+    function randomInt(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+
+    function updateMonitoring() {
+        document.getElementById("playerCount").innerText = randomInt(22, 50);
+        document.getElementById("pingValue").innerText = randomInt(20, 60);
+    }
+
+    setInterval(updateMonitoring, 3000);
+    updateMonitoring();
+
+    // POPUP MUSIC
+    const popup = document.getElementById("welcomePopup");
+    const music = document.getElementById("bgMusic");
+
+    document.getElementById("yesMusic").onclick = () => {
+        music.play();
+        popup.style.display = "none";
+    };
+
+    document.getElementById("noMusic").onclick = () => {
+        popup.style.display = "none";
+    };
+</script>
+
+</body>
+</html>
